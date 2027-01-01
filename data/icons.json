@@ -1,0 +1,567 @@
+{
+  "CH00": {
+    "label": "🧵",
+    "src": "assets/icons/CH00.png",
+    "group": "characters"
+  },
+  "CH01": {
+    "label": "🎞️",
+    "src": "assets/icons/CH01.png",
+    "group": "characters"
+  },
+  "CH02": {
+    "label": "🍬",
+    "src": "assets/icons/CH02.png",
+    "group": "characters"
+  },
+  "CH03": {
+    "label": "⭐️",
+    "src": "assets/icons/CH03.png",
+    "group": "characters"
+  },
+  "CH04": {
+    "label": "🚬",
+    "src": "assets/icons/CH04.png",
+    "group": "characters"
+  },
+  "CH05": {
+    "label": "👑",
+    "src": "assets/icons/CH05.png",
+    "group": "characters"
+  },
+  "CH06": {
+    "label": "🧩",
+    "src": "assets/icons/CH06.png",
+    "group": "characters"
+  },
+  "CH07": {
+    "label": "🍴",
+    "src": "assets/icons/CH07.png",
+    "group": "characters"
+  },
+  "CH08": {
+    "label": "🐍",
+    "src": "assets/icons/CH08.png",
+    "group": "characters"
+  },
+  "CH09": {
+    "label": "🍩",
+    "src": "assets/icons/CH09.png",
+    "group": "characters"
+  },
+  "CH10": {
+    "label": "🌹",
+    "src": "assets/icons/CH10.png",
+    "group": "characters"
+  },
+  "CH11": {
+    "label": "🦎",
+    "src": "assets/icons/CH11.png",
+    "group": "characters"
+  },
+  "CH12": {
+    "label": "🌙",
+    "src": "assets/icons/CH12.png",
+    "group": "characters"
+  },
+  "CH13": {
+    "label": "📘",
+    "src": "assets/icons/CH13.png",
+    "group": "characters"
+  },
+  "CH14": {
+    "label": "🎧",
+    "src": "assets/icons/CH14.png",
+    "group": "characters"
+  },
+  "CH15": {
+    "label": "💻",
+    "src": "assets/icons/CH15.png",
+    "group": "characters"
+  },
+  "CH16": {
+    "label": "⚔️",
+    "src": "assets/icons/CH16.png",
+    "group": "characters"
+  },
+  "CH17": {
+    "label": "🌏",
+    "src": "assets/icons/CH17.png",
+    "group": "characters"
+  },
+  "CH18": {
+    "label": "🧹",
+    "src": "assets/icons/CH18.png",
+    "group": "characters"
+  },
+  "CH19": {
+    "label": "🔮",
+    "src": "assets/icons/CH19.png",
+    "group": "characters"
+  },
+  "CH20": {
+    "label": "🥃",
+    "src": "assets/icons/CH20.png",
+    "group": "characters"
+  },
+  "CH21": {
+    "label": "🎨",
+    "src": "assets/icons/CH21.png",
+    "group": "characters"
+  },
+  "F01": {
+    "label": "月替わりのプレート",
+    "src": "assets/icons/F01.svg",
+    "group": "products"
+  },
+  "F02": {
+    "label": "クラブハウスサンド",
+    "src": "assets/icons/F02.svg",
+    "group": "products"
+  },
+  "F03": {
+    "label": "ドリア",
+    "src": "assets/icons/F03.svg",
+    "group": "products"
+  },
+  "F04": {
+    "label": "ガパオ",
+    "src": "assets/icons/F04.svg",
+    "group": "products"
+  },
+  "F05": {
+    "label": "あぶりサーモンとアボカドボウル",
+    "src": "assets/icons/F05.svg",
+    "group": "products"
+  },
+  "F06": {
+    "label": "サラダセット",
+    "src": "assets/icons/F06.svg",
+    "group": "products"
+  },
+  "F07": {
+    "label": "グラタン",
+    "src": "assets/icons/F07.svg",
+    "group": "products"
+  },
+  "F08": {
+    "label": "ナポリタン",
+    "src": "assets/icons/F08.svg",
+    "group": "products"
+  },
+  "F09": {
+    "label": "クロックムッシュ",
+    "src": "assets/icons/F09.svg",
+    "group": "products"
+  },
+  "F10": {
+    "label": "キッシュプレート",
+    "src": "assets/icons/F10.svg",
+    "group": "products"
+  },
+  "F11": {
+    "label": "オムライス",
+    "src": "assets/icons/F11.svg",
+    "group": "products"
+  },
+  "F12": {
+    "label": "特製ハンバーグプレート",
+    "src": "assets/icons/F12.svg",
+    "group": "products"
+  },
+  "F13": {
+    "label": "春野菜のクリームパスタ",
+    "src": "assets/icons/F13.svg",
+    "group": "products"
+  },
+  "F14": {
+    "label": "夏野菜カレー",
+    "src": "assets/icons/F14.svg",
+    "group": "products"
+  },
+  "F15": {
+    "label": "きのこのリゾット",
+    "src": "assets/icons/F15.svg",
+    "group": "products"
+  },
+  "F16": {
+    "label": "ビーフシチュー",
+    "src": "assets/icons/F16.svg",
+    "group": "products"
+  },
+  "S01": {
+    "label": "杏仁豆腐",
+    "src": "assets/icons/S01.svg",
+    "group": "products"
+  },
+  "S02": {
+    "label": "ベイクドチーズケーキ",
+    "src": "assets/icons/S02.svg",
+    "group": "products"
+  },
+  "S03": {
+    "label": "プリン",
+    "src": "assets/icons/S03.svg",
+    "group": "products"
+  },
+  "S04": {
+    "label": "ガトーショコラ",
+    "src": "assets/icons/S04.svg",
+    "group": "products"
+  },
+  "S05": {
+    "label": "スコーン",
+    "src": "assets/icons/S05.svg",
+    "group": "products"
+  },
+  "S06": {
+    "label": "コーヒーゼリー",
+    "src": "assets/icons/S06.svg",
+    "group": "products"
+  },
+  "S07": {
+    "label": "ティラミス",
+    "src": "assets/icons/S07.svg",
+    "group": "products"
+  },
+  "S08": {
+    "label": "フレンチトースト",
+    "src": "assets/icons/S08.svg",
+    "group": "products"
+  },
+  "S09": {
+    "label": "スフレパンケーキ",
+    "src": "assets/icons/S09.svg",
+    "group": "products"
+  },
+  "S10": {
+    "label": "クレームブリュレ",
+    "src": "assets/icons/S10.svg",
+    "group": "products"
+  },
+  "S11": {
+    "label": "フルーツタルト",
+    "src": "assets/icons/S11.svg",
+    "group": "products"
+  },
+  "S12": {
+    "label": "チョコレートパフェ",
+    "src": "assets/icons/S12.svg",
+    "group": "products"
+  },
+  "S13": {
+    "label": "いちごのタルト",
+    "src": "assets/icons/S13.svg",
+    "group": "products"
+  },
+  "S14": {
+    "label": "桃のパフェ",
+    "src": "assets/icons/S14.svg",
+    "group": "products"
+  },
+  "S15": {
+    "label": "モンブラン",
+    "src": "assets/icons/S15.svg",
+    "group": "products"
+  },
+  "S16": {
+    "label": "フォンダンショコラ",
+    "src": "assets/icons/S16.svg",
+    "group": "products"
+  },
+  "D01": {
+    "label": "アイスティー",
+    "src": "assets/icons/D01.svg",
+    "group": "products"
+  },
+  "D02": {
+    "label": "ホットコーヒー",
+    "src": "assets/icons/D02.svg",
+    "group": "products"
+  },
+  "D03": {
+    "label": "ホットカフェラテ",
+    "src": "assets/icons/D03.svg",
+    "group": "products"
+  },
+  "D04": {
+    "label": "アイスコーヒー",
+    "src": "assets/icons/D04.svg",
+    "group": "products"
+  },
+  "D05": {
+    "label": "ホットアールグレイ",
+    "src": "assets/icons/D05.svg",
+    "group": "products"
+  },
+  "D06": {
+    "label": "オレンジジュース",
+    "src": "assets/icons/D06.svg",
+    "group": "products"
+  },
+  "D07": {
+    "label": "ロイヤルミルクティー",
+    "src": "assets/icons/D07.svg",
+    "group": "products"
+  },
+  "D08": {
+    "label": "レモネード",
+    "src": "assets/icons/D08.svg",
+    "group": "products"
+  },
+  "D09": {
+    "label": "フルーツスムージー",
+    "src": "assets/icons/D09.svg",
+    "group": "products"
+  },
+  "D10": {
+    "label": "キャラメルフラッペ",
+    "src": "assets/icons/D10.svg",
+    "group": "products"
+  },
+  "D11": {
+    "label": "カフェモカ",
+    "src": "assets/icons/D11.svg",
+    "group": "products"
+  },
+  "D12": {
+    "label": "自家製ジンジャーエール",
+    "src": "assets/icons/D12.svg",
+    "group": "products"
+  },
+  "D13": {
+    "label": "桜ラテ",
+    "src": "assets/icons/D13.svg",
+    "group": "products"
+  },
+  "D14": {
+    "label": "パッションフルーツソーダ",
+    "src": "assets/icons/D14.svg",
+    "group": "products"
+  },
+  "D15": {
+    "label": "ほうじ茶ラテ",
+    "src": "assets/icons/D15.svg",
+    "group": "products"
+  },
+  "D16": {
+    "label": "ホットチョコレート",
+    "src": "assets/icons/D16.svg",
+    "group": "products"
+  },
+  "EQ01": {
+    "label": "業務用冷蔵庫",
+    "src": "assets/icons/EQ01.svg",
+    "group": "equipment"
+  },
+  "EQ02": {
+    "label": "真空包装機",
+    "src": "assets/icons/EQ02.svg",
+    "group": "equipment"
+  },
+  "EQ03": {
+    "label": "スイーツ専用冷蔵庫",
+    "src": "assets/icons/EQ03.svg",
+    "group": "equipment"
+  },
+  "EQ04": {
+    "label": "ドリンクディスペンサー",
+    "src": "assets/icons/EQ04.svg",
+    "group": "equipment"
+  },
+  "EQ05": {
+    "label": "デジタルメニューボード",
+    "src": "assets/icons/EQ05.svg",
+    "group": "equipment"
+  },
+  "EQ06": {
+    "label": "高性能オーブン",
+    "src": "assets/icons/EQ06.svg",
+    "group": "equipment"
+  },
+  "EQ07": {
+    "label": "スイーツショーケース",
+    "src": "assets/icons/EQ07.svg",
+    "group": "equipment"
+  },
+  "EQ08": {
+    "label": "高性能エスプレッソマシン",
+    "src": "assets/icons/EQ08.svg",
+    "group": "equipment"
+  },
+  "EQ09": {
+    "label": "バー専用冷蔵庫",
+    "src": "assets/icons/EQ09.svg",
+    "group": "equipment"
+  },
+  "EQ10": {
+    "label": "高級グラスセット",
+    "src": "assets/icons/EQ10.svg",
+    "group": "equipment"
+  },
+  "EQ11": {
+    "label": "プレミアム製氷機",
+    "src": "assets/icons/EQ11.svg",
+    "group": "equipment"
+  },
+  "EQ12": {
+    "label": "多機能調理機器",
+    "src": "assets/icons/EQ12.svg",
+    "group": "equipment"
+  },
+  "EQ13": {
+    "label": "業務用グリル",
+    "src": "assets/icons/EQ13.svg",
+    "group": "equipment"
+  },
+  "EQ14": {
+    "label": "製菓用オーブン",
+    "src": "assets/icons/EQ14.svg",
+    "group": "equipment"
+  },
+  "EQ15": {
+    "label": "業務用ブレンダー",
+    "src": "assets/icons/EQ15.svg",
+    "group": "equipment"
+  },
+  "DRESS01": {
+    "label": "フローリストカフェ",
+    "src": "assets/icons/DRESS01.svg",
+    "group": "events"
+  },
+  "DRESS02": {
+    "label": "アリス",
+    "src": "assets/icons/DRESS02.svg",
+    "group": "events"
+  },
+  "DRESS03": {
+    "label": "学生服",
+    "src": "assets/icons/DRESS03.svg",
+    "group": "events"
+  },
+  "DRESS04": {
+    "label": "ハロウィン",
+    "src": "assets/icons/DRESS04.svg",
+    "group": "events"
+  },
+  "DRESS05": {
+    "label": "中華",
+    "src": "assets/icons/DRESS05.svg",
+    "group": "events"
+  },
+  "DRESS06": {
+    "label": "アメリカンダイナー",
+    "src": "assets/icons/DRESS06.svg",
+    "group": "events"
+  },
+  "cafe": {
+    "label": "cafe",
+    "src": "assets/icons/cafe.svg",
+    "group": "ui"
+  },
+  "bar": {
+    "label": "bar",
+    "src": "assets/icons/bar.svg",
+    "group": "ui"
+  },
+  "schedule": {
+    "label": "schedule",
+    "src": "assets/icons/schedule.svg",
+    "group": "ui"
+  },
+  "exchange": {
+    "label": "exchange",
+    "src": "assets/icons/exchange.svg",
+    "group": "ui"
+  },
+  "records": {
+    "label": "records",
+    "src": "assets/icons/records.svg",
+    "group": "ui"
+  },
+  "settings": {
+    "label": "settings",
+    "src": "assets/icons/settings.svg",
+    "group": "ui"
+  },
+  "sun": {
+    "label": "sun",
+    "src": "assets/icons/sun.svg",
+    "group": "ui"
+  },
+  "moon": {
+    "label": "moon",
+    "src": "assets/icons/moon.svg",
+    "group": "ui"
+  },
+  "cloud": {
+    "label": "cloud",
+    "src": "assets/icons/cloud.svg",
+    "group": "ui"
+  },
+  "rain": {
+    "label": "rain",
+    "src": "assets/icons/rain.svg",
+    "group": "ui"
+  },
+  "snow": {
+    "label": "snow",
+    "src": "assets/icons/snow.svg",
+    "group": "ui"
+  },
+  "spring": {
+    "label": "spring",
+    "src": "assets/icons/spring.svg",
+    "group": "ui"
+  },
+  "summer": {
+    "label": "summer",
+    "src": "assets/icons/summer.svg",
+    "group": "ui"
+  },
+  "autumn": {
+    "label": "autumn",
+    "src": "assets/icons/autumn.svg",
+    "group": "ui"
+  },
+  "winter": {
+    "label": "winter",
+    "src": "assets/icons/winter.svg",
+    "group": "ui"
+  },
+  "agency": {
+    "label": "agency",
+    "src": "assets/icons/agency.svg",
+    "group": "ui"
+  },
+  "trust": {
+    "label": "trust",
+    "src": "assets/icons/trust.svg",
+    "group": "ui"
+  },
+  "lock": {
+    "label": "lock",
+    "src": "assets/icons/lock.svg",
+    "group": "ui"
+  },
+  "check": {
+    "label": "check",
+    "src": "assets/icons/check.svg",
+    "group": "ui"
+  },
+  "back": {
+    "label": "back",
+    "src": "assets/icons/back.svg",
+    "group": "ui"
+  },
+  "birthday": {
+    "label": "birthday",
+    "src": "assets/icons/birthday.svg",
+    "group": "ui"
+  },
+  "money": {
+    "label": "money",
+    "src": "assets/icons/money.svg",
+    "group": "ui"
+  }
+}

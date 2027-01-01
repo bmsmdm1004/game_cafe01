@@ -1,0 +1,2287 @@
+[
+  {
+    "id": "F01",
+    "category": "F",
+    "name": "月替わりのプレート",
+    "price": 1400,
+    "costPercent": 35,
+    "popularity": 5,
+    "tags": [
+      "温かい",
+      "食事",
+      "野菜",
+      "看板"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "customer": [
+        75,
+        50,
+        75,
+        100,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "regular",
+    "initialAwareness": 30,
+    "monthlyDescription": {
+      "1": "豚肉の赤ワイン煮／根菜のロースト",
+      "2": "白身魚のムニエル／ほうれん草のソテー",
+      "3": "ハーブチキン／菜の花と新じゃが",
+      "4": "サーモンのレモンソテー／アスパラガス",
+      "5": "鶏肉と春野菜のグリル／新玉ねぎのマリネ",
+      "6": "白身魚の香草焼き／彩り野菜のマリネ",
+      "7": "チキンのトマト煮／ズッキーニのグリル",
+      "8": "豚しゃぶの香味ソース／夏野菜のサラダ",
+      "9": "鶏肉のバルサミコソテー／さつまいものロースト",
+      "10": "秋鮭のきのこソース／かぼちゃのグリル",
+      "11": "ポークソテー／きのこと根菜のソテー",
+      "12": "白身魚のクリーム煮／冬野菜の温サラダ"
+    }
+  },
+  {
+    "id": "F02",
+    "category": "F",
+    "name": "クラブハウスサンド",
+    "price": 1200,
+    "costPercent": 35,
+    "popularity": 4,
+    "tags": [
+      "食事",
+      "軽食",
+      "定番"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "customer": [
+        100,
+        75,
+        75,
+        75,
+        75,
+        50,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "regular",
+    "initialAwareness": 30
+  },
+  {
+    "id": "F03",
+    "category": "F",
+    "name": "ドリア",
+    "price": 1150,
+    "costPercent": 30,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "濃厚",
+      "食事"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "temperature": [
+        100,
+        75,
+        50,
+        50,
+        25
+      ],
+      "customer": [
+        75,
+        75,
+        75,
+        50,
+        75,
+        50,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        75,
+        75
+      ]
+    },
+    "unlock": "regular",
+    "initialAwareness": 30
+  },
+  {
+    "id": "F04",
+    "category": "F",
+    "name": "ガパオ",
+    "price": 1200,
+    "costPercent": 30,
+    "popularity": 4,
+    "tags": [
+      "温かい",
+      "スパイシー",
+      "食事"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "customer": [
+        75,
+        75,
+        50,
+        75,
+        75,
+        50,
+        25
+      ],
+      "season": [
+        50,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "initialLimited",
+    "initialAwareness": 10
+  },
+  {
+    "id": "F05",
+    "category": "F",
+    "name": "あぶりサーモンとアボカドボウル",
+    "price": 1450,
+    "costPercent": 40,
+    "popularity": 4,
+    "tags": [
+      "魚介",
+      "野菜",
+      "食事",
+      "ヘルシー"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        75,
+        75
+      ],
+      "customer": [
+        75,
+        50,
+        50,
+        75,
+        100,
+        75,
+        50
+      ],
+      "season": [
+        50,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "initialLimited",
+    "initialAwareness": 10
+  },
+  {
+    "id": "F06",
+    "category": "F",
+    "name": "サラダセット",
+    "price": 1100,
+    "costPercent": 35,
+    "popularity": 2,
+    "tags": [
+      "野菜",
+      "軽め",
+      "ヘルシー"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        25,
+        25
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        75,
+        75
+      ],
+      "customer": [
+        75,
+        25,
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        75,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "initialLimited",
+    "initialAwareness": 10
+  },
+  {
+    "id": "F07",
+    "category": "F",
+    "name": "グラタン",
+    "price": 1250,
+    "costPercent": 35,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "濃厚",
+      "食事"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "temperature": [
+        100,
+        75,
+        50,
+        50,
+        25
+      ],
+      "customer": [
+        75,
+        75,
+        75,
+        50,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        75,
+        75
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 150000,
+    "requiredEquipment": null,
+    "initialAwareness": 0
+  },
+  {
+    "id": "F08",
+    "category": "F",
+    "name": "ナポリタン",
+    "price": 1100,
+    "costPercent": 30,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "食事",
+      "懐かしい"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        75,
+        75,
+        50,
+        50
+      ],
+      "customer": [
+        75,
+        75,
+        100,
+        50,
+        50,
+        50,
+        100
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 100000,
+    "requiredEquipment": null,
+    "initialAwareness": 0
+  },
+  {
+    "id": "F09",
+    "category": "F",
+    "name": "クロックムッシュ",
+    "price": 1150,
+    "costPercent": 35,
+    "popularity": 2,
+    "tags": [
+      "温かい",
+      "チーズ",
+      "軽食"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        75,
+        50,
+        50,
+        50
+      ],
+      "customer": [
+        75,
+        50,
+        50,
+        75,
+        75,
+        75,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 200000,
+    "requiredEquipment": "EQ12",
+    "initialAwareness": 0
+  },
+  {
+    "id": "F10",
+    "category": "F",
+    "name": "キッシュプレート",
+    "price": 1300,
+    "costPercent": 35,
+    "popularity": 1,
+    "tags": [
+      "卵",
+      "野菜",
+      "軽食"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        50,
+        50
+      ],
+      "customer": [
+        50,
+        25,
+        50,
+        75,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        75,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 250000,
+    "requiredEquipment": "EQ13",
+    "initialAwareness": 0
+  },
+  {
+    "id": "F11",
+    "category": "F",
+    "name": "オムライス",
+    "price": 1300,
+    "costPercent": 30,
+    "popularity": 4,
+    "tags": [
+      "温かい",
+      "卵",
+      "食事"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        50
+      ],
+      "customer": [
+        75,
+        75,
+        100,
+        50,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "achievement",
+    "condition": {
+      "cafeVisitors": 2000
+    },
+    "initialAwareness": 0
+  },
+  {
+    "id": "F12",
+    "category": "F",
+    "name": "特製ハンバーグプレート",
+    "price": 1600,
+    "costPercent": 40,
+    "popularity": 4,
+    "tags": [
+      "温かい",
+      "肉",
+      "食事",
+      "満足感"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        50
+      ],
+      "customer": [
+        75,
+        75,
+        100,
+        75,
+        50,
+        75,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "achievement",
+    "condition": {
+      "foodUnits": 3000
+    },
+    "initialAwareness": 0
+  },
+  {
+    "id": "F13",
+    "category": "F",
+    "name": "春野菜のクリームパスタ",
+    "price": 1350,
+    "costPercent": 35,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "野菜",
+      "クリーミー"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        50,
+        50,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        100,
+        0,
+        0,
+        0
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "spring",
+    "initialAwareness": 0
+  },
+  {
+    "id": "F14",
+    "category": "F",
+    "name": "夏野菜カレー",
+    "price": 1300,
+    "costPercent": 30,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "野菜",
+      "スパイシー"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        100,
+        75
+      ],
+      "customer": [
+        75,
+        100,
+        75,
+        75,
+        75,
+        50,
+        50
+      ],
+      "season": [
+        0,
+        100,
+        0,
+        0
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "summer",
+    "initialAwareness": 0
+  },
+  {
+    "id": "F15",
+    "category": "F",
+    "name": "きのこのリゾット",
+    "price": 1350,
+    "costPercent": 35,
+    "popularity": 2,
+    "tags": [
+      "温かい",
+      "きのこ",
+      "食事"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        100,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        50,
+        50,
+        50,
+        75,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        0,
+        0,
+        100,
+        0
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "autumn",
+    "initialAwareness": 0
+  },
+  {
+    "id": "F16",
+    "category": "F",
+    "name": "ビーフシチュー",
+    "price": 1600,
+    "costPercent": 40,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "肉",
+      "濃厚",
+      "満足感"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "temperature": [
+        100,
+        100,
+        75,
+        25,
+        25
+      ],
+      "customer": [
+        75,
+        50,
+        75,
+        75,
+        75,
+        100,
+        75
+      ],
+      "season": [
+        0,
+        0,
+        0,
+        100
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "winter",
+    "initialAwareness": 0
+  },
+  {
+    "id": "S01",
+    "category": "S",
+    "name": "杏仁豆腐",
+    "price": 600,
+    "costPercent": 25,
+    "popularity": 3,
+    "tags": [
+      "冷たい",
+      "甘い",
+      "軽め"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        25
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        75,
+        100
+      ],
+      "customer": [
+        75,
+        75,
+        75,
+        50,
+        50,
+        50,
+        100
+      ],
+      "season": [
+        50,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "regular",
+    "initialAwareness": 30
+  },
+  {
+    "id": "S02",
+    "category": "S",
+    "name": "ベイクドチーズケーキ",
+    "price": 750,
+    "costPercent": 35,
+    "popularity": 5,
+    "tags": [
+      "甘い",
+      "濃厚",
+      "定番"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        75,
+        75,
+        75,
+        50
+      ],
+      "customer": [
+        75,
+        75,
+        75,
+        75,
+        100,
+        75,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "regular",
+    "initialAwareness": 30
+  },
+  {
+    "id": "S03",
+    "category": "S",
+    "name": "プリン",
+    "price": 650,
+    "costPercent": 25,
+    "popularity": 4,
+    "tags": [
+      "冷たい",
+      "甘い",
+      "懐かしい"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "customer": [
+        75,
+        75,
+        100,
+        50,
+        75,
+        50,
+        100
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "regular",
+    "initialAwareness": 30
+  },
+  {
+    "id": "S04",
+    "category": "S",
+    "name": "ガトーショコラ",
+    "price": 750,
+    "costPercent": 30,
+    "popularity": 4,
+    "tags": [
+      "甘い",
+      "チョコ",
+      "濃厚"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        50
+      ],
+      "customer": [
+        50,
+        75,
+        75,
+        75,
+        75,
+        100,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        75,
+        75
+      ]
+    },
+    "unlock": "initialLimited",
+    "initialAwareness": 10
+  },
+  {
+    "id": "S05",
+    "category": "S",
+    "name": "スコーン",
+    "price": 550,
+    "costPercent": 25,
+    "popularity": 2,
+    "tags": [
+      "焼き菓子",
+      "軽食"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        50
+      ],
+      "customer": [
+        75,
+        50,
+        50,
+        50,
+        75,
+        50,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "initialLimited",
+    "initialAwareness": 10
+  },
+  {
+    "id": "S06",
+    "category": "S",
+    "name": "コーヒーゼリー",
+    "price": 600,
+    "costPercent": 25,
+    "popularity": 2,
+    "tags": [
+      "冷たい",
+      "ほろ苦い",
+      "軽め"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        25
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        100,
+        100
+      ],
+      "customer": [
+        100,
+        50,
+        50,
+        50,
+        50,
+        50,
+        75
+      ],
+      "season": [
+        50,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "initialLimited",
+    "initialAwareness": 10
+  },
+  {
+    "id": "S07",
+    "category": "S",
+    "name": "ティラミス",
+    "price": 800,
+    "costPercent": 35,
+    "popularity": 3,
+    "tags": [
+      "冷たい",
+      "ほろ苦い",
+      "濃厚"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        75,
+        50
+      ],
+      "customer": [
+        75,
+        75,
+        50,
+        75,
+        75,
+        75,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 150000,
+    "requiredEquipment": null,
+    "initialAwareness": 0
+  },
+  {
+    "id": "S08",
+    "category": "S",
+    "name": "フレンチトースト",
+    "price": 850,
+    "costPercent": 30,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "甘い",
+      "満足感"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        50,
+        75
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        50,
+        100,
+        75,
+        75,
+        75,
+        75,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 150000,
+    "requiredEquipment": null,
+    "initialAwareness": 0
+  },
+  {
+    "id": "S09",
+    "category": "S",
+    "name": "スフレパンケーキ",
+    "price": 950,
+    "costPercent": 30,
+    "popularity": 4,
+    "tags": [
+      "温かい",
+      "甘い",
+      "ふんわり",
+      "ご褒美"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        50
+      ],
+      "customer": [
+        50,
+        75,
+        75,
+        75,
+        100,
+        100,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 350000,
+    "requiredEquipment": "EQ14",
+    "initialAwareness": 0
+  },
+  {
+    "id": "S10",
+    "category": "S",
+    "name": "クレームブリュレ",
+    "price": 800,
+    "costPercent": 30,
+    "popularity": 2,
+    "tags": [
+      "甘い",
+      "濃厚",
+      "ご褒美"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        75,
+        50
+      ],
+      "customer": [
+        50,
+        50,
+        50,
+        75,
+        75,
+        100,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 250000,
+    "requiredEquipment": "EQ12",
+    "initialAwareness": 0
+  },
+  {
+    "id": "S11",
+    "category": "S",
+    "name": "フルーツタルト",
+    "price": 900,
+    "costPercent": 35,
+    "popularity": 3,
+    "tags": [
+      "果物",
+      "甘い",
+      "華やか"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "customer": [
+        50,
+        50,
+        75,
+        75,
+        100,
+        100,
+        75
+      ],
+      "season": [
+        75,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "achievement",
+    "condition": {
+      "cafeRevenue": 5000000
+    },
+    "initialAwareness": 0
+  },
+  {
+    "id": "S12",
+    "category": "S",
+    "name": "チョコレートパフェ",
+    "price": 950,
+    "costPercent": 30,
+    "popularity": 3,
+    "tags": [
+      "冷たい",
+      "チョコ",
+      "甘い",
+      "ご褒美"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        75,
+        100
+      ],
+      "customer": [
+        25,
+        100,
+        75,
+        75,
+        100,
+        75,
+        25
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "achievement",
+    "condition": {
+      "goodDays": 40
+    },
+    "initialAwareness": 0
+  },
+  {
+    "id": "S13",
+    "category": "S",
+    "name": "いちごのタルト",
+    "price": 950,
+    "costPercent": 35,
+    "popularity": 3,
+    "tags": [
+      "果物",
+      "甘い",
+      "華やか"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        75,
+        50
+      ],
+      "customer": [
+        50,
+        75,
+        75,
+        100,
+        100,
+        100,
+        75
+      ],
+      "season": [
+        100,
+        0,
+        0,
+        0
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "spring",
+    "initialAwareness": 0
+  },
+  {
+    "id": "S14",
+    "category": "S",
+    "name": "桃のパフェ",
+    "price": 1000,
+    "costPercent": 35,
+    "popularity": 3,
+    "tags": [
+      "冷たい",
+      "果物",
+      "甘い",
+      "華やか"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        100,
+        100
+      ],
+      "customer": [
+        25,
+        75,
+        75,
+        100,
+        100,
+        100,
+        50
+      ],
+      "season": [
+        0,
+        100,
+        0,
+        0
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "summer",
+    "initialAwareness": 0
+  },
+  {
+    "id": "S15",
+    "category": "S",
+    "name": "モンブラン",
+    "price": 850,
+    "costPercent": 35,
+    "popularity": 3,
+    "tags": [
+      "栗",
+      "甘い",
+      "濃厚"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        75,
+        50,
+        75,
+        75,
+        75,
+        75,
+        100
+      ],
+      "season": [
+        0,
+        0,
+        100,
+        0
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "autumn",
+    "initialAwareness": 0
+  },
+  {
+    "id": "S16",
+    "category": "S",
+    "name": "フォンダンショコラ",
+    "price": 900,
+    "costPercent": 30,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "チョコ",
+      "濃厚",
+      "ご褒美"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "temperature": [
+        100,
+        100,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        50,
+        75,
+        50,
+        75,
+        75,
+        100,
+        50
+      ],
+      "season": [
+        0,
+        0,
+        0,
+        100
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "winter",
+    "initialAwareness": 0
+  },
+  {
+    "id": "D01",
+    "category": "D",
+    "name": "アイスティー",
+    "price": 500,
+    "costPercent": 15,
+    "popularity": 4,
+    "tags": [
+      "冷たい",
+      "すっきり"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        25
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        100,
+        100
+      ],
+      "customer": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "regular",
+    "initialAwareness": 30
+  },
+  {
+    "id": "D02",
+    "category": "D",
+    "name": "ホットコーヒー",
+    "price": 500,
+    "costPercent": 15,
+    "popularity": 5,
+    "tags": [
+      "温かい",
+      "苦味",
+      "定番"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "temperature": [
+        100,
+        75,
+        50,
+        50,
+        25
+      ],
+      "customer": [
+        100,
+        50,
+        75,
+        50,
+        50,
+        50,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "regular",
+    "initialAwareness": 30
+  },
+  {
+    "id": "D03",
+    "category": "D",
+    "name": "ホットカフェラテ",
+    "price": 600,
+    "costPercent": 20,
+    "popularity": 4,
+    "tags": [
+      "温かい",
+      "ミルク",
+      "まろやか"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "temperature": [
+        100,
+        75,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "regular",
+    "initialAwareness": 30
+  },
+  {
+    "id": "D04",
+    "category": "D",
+    "name": "アイスコーヒー",
+    "price": 500,
+    "costPercent": 15,
+    "popularity": 4,
+    "tags": [
+      "冷たい",
+      "苦味",
+      "すっきり"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        25
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        100,
+        100
+      ],
+      "customer": [
+        100,
+        50,
+        75,
+        75,
+        50,
+        50,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "initialLimited",
+    "initialAwareness": 10
+  },
+  {
+    "id": "D05",
+    "category": "D",
+    "name": "ホットアールグレイ",
+    "price": 500,
+    "costPercent": 15,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "香り"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        50,
+        75
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        75,
+        50,
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "initialLimited",
+    "initialAwareness": 10
+  },
+  {
+    "id": "D06",
+    "category": "D",
+    "name": "オレンジジュース",
+    "price": 550,
+    "costPercent": 25,
+    "popularity": 3,
+    "tags": [
+      "冷たい",
+      "果物",
+      "爽やか"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        50,
+        50,
+        75,
+        75,
+        100
+      ],
+      "customer": [
+        50,
+        75,
+        100,
+        75,
+        50,
+        50,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    "unlock": "initialLimited",
+    "initialAwareness": 10
+  },
+  {
+    "id": "D07",
+    "category": "D",
+    "name": "ロイヤルミルクティー",
+    "price": 650,
+    "costPercent": 20,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "ミルク",
+      "濃厚"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "temperature": [
+        100,
+        75,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        50,
+        75,
+        75,
+        50,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        50,
+        50,
+        75,
+        75
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 100000,
+    "requiredEquipment": null,
+    "initialAwareness": 0
+  },
+  {
+    "id": "D08",
+    "category": "D",
+    "name": "レモネード",
+    "price": 650,
+    "costPercent": 20,
+    "popularity": 3,
+    "tags": [
+      "冷たい",
+      "酸味",
+      "爽やか"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        25,
+        25
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        100,
+        100
+      ],
+      "customer": [
+        50,
+        75,
+        75,
+        75,
+        75,
+        75,
+        50
+      ],
+      "season": [
+        50,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 100000,
+    "requiredEquipment": null,
+    "initialAwareness": 0
+  },
+  {
+    "id": "D09",
+    "category": "D",
+    "name": "フルーツスムージー",
+    "price": 800,
+    "costPercent": 25,
+    "popularity": 3,
+    "tags": [
+      "冷たい",
+      "果物",
+      "ヘルシー"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        25
+      ],
+      "temperature": [
+        25,
+        25,
+        75,
+        100,
+        100
+      ],
+      "customer": [
+        50,
+        75,
+        75,
+        75,
+        100,
+        75,
+        50
+      ],
+      "season": [
+        50,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 250000,
+    "requiredEquipment": "EQ15",
+    "initialAwareness": 0
+  },
+  {
+    "id": "D10",
+    "category": "D",
+    "name": "キャラメルフラッペ",
+    "price": 750,
+    "costPercent": 25,
+    "popularity": 3,
+    "tags": [
+      "冷たい",
+      "甘い",
+      "濃厚",
+      "ご褒美"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        25
+      ],
+      "temperature": [
+        25,
+        25,
+        75,
+        100,
+        100
+      ],
+      "customer": [
+        25,
+        100,
+        75,
+        75,
+        100,
+        75,
+        25
+      ],
+      "season": [
+        50,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "development",
+    "developmentCost": 300000,
+    "requiredEquipment": "EQ12",
+    "initialAwareness": 0
+  },
+  {
+    "id": "D11",
+    "category": "D",
+    "name": "カフェモカ",
+    "price": 700,
+    "costPercent": 20,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "チョコ",
+      "甘い"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        50,
+        75
+      ],
+      "temperature": [
+        100,
+        75,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        75,
+        75,
+        50,
+        50,
+        75,
+        75,
+        50
+      ],
+      "season": [
+        50,
+        50,
+        50,
+        75
+      ]
+    },
+    "unlock": "achievement",
+    "condition": {
+      "drinkUnits": 5000
+    },
+    "initialAwareness": 0
+  },
+  {
+    "id": "D12",
+    "category": "D",
+    "name": "自家製ジンジャーエール",
+    "price": 750,
+    "costPercent": 20,
+    "popularity": 2,
+    "tags": [
+      "冷たい",
+      "炭酸",
+      "爽やか"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        100,
+        100
+      ],
+      "customer": [
+        75,
+        50,
+        50,
+        100,
+        75,
+        75,
+        75
+      ],
+      "season": [
+        50,
+        75,
+        50,
+        50
+      ]
+    },
+    "unlock": "achievement",
+    "condition": {
+      "reputation": 70
+    },
+    "initialAwareness": 0
+  },
+  {
+    "id": "D13",
+    "category": "D",
+    "name": "桜ラテ",
+    "price": 750,
+    "costPercent": 20,
+    "popularity": 2,
+    "tags": [
+      "温かい",
+      "香り",
+      "甘い",
+      "華やか"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "temperature": [
+        75,
+        75,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        50,
+        75,
+        50,
+        100,
+        100,
+        100,
+        50
+      ],
+      "season": [
+        100,
+        0,
+        0,
+        0
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "spring",
+    "initialAwareness": 0
+  },
+  {
+    "id": "D14",
+    "category": "D",
+    "name": "パッションフルーツソーダ",
+    "price": 750,
+    "costPercent": 25,
+    "popularity": 2,
+    "tags": [
+      "冷たい",
+      "果物",
+      "炭酸",
+      "爽やか"
+    ],
+    "fit": {
+      "weather": [
+        75,
+        50,
+        50,
+        25,
+        50
+      ],
+      "temperature": [
+        25,
+        50,
+        75,
+        100,
+        100
+      ],
+      "customer": [
+        50,
+        75,
+        75,
+        100,
+        100,
+        75,
+        50
+      ],
+      "season": [
+        0,
+        100,
+        0,
+        0
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "summer",
+    "initialAwareness": 0
+  },
+  {
+    "id": "D15",
+    "category": "D",
+    "name": "ほうじ茶ラテ",
+    "price": 700,
+    "costPercent": 20,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "香ばしい",
+      "まろやか"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        50,
+        75
+      ],
+      "temperature": [
+        100,
+        100,
+        75,
+        50,
+        25
+      ],
+      "customer": [
+        75,
+        50,
+        75,
+        75,
+        75,
+        75,
+        100
+      ],
+      "season": [
+        0,
+        0,
+        100,
+        0
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "autumn",
+    "initialAwareness": 0
+  },
+  {
+    "id": "D16",
+    "category": "D",
+    "name": "ホットチョコレート",
+    "price": 750,
+    "costPercent": 25,
+    "popularity": 3,
+    "tags": [
+      "温かい",
+      "チョコ",
+      "甘い",
+      "濃厚"
+    ],
+    "fit": {
+      "weather": [
+        50,
+        50,
+        75,
+        75,
+        75
+      ],
+      "temperature": [
+        100,
+        100,
+        75,
+        25,
+        25
+      ],
+      "customer": [
+        50,
+        100,
+        100,
+        75,
+        75,
+        100,
+        50
+      ],
+      "season": [
+        0,
+        0,
+        0,
+        100
+      ]
+    },
+    "unlock": "seasonal",
+    "season": "winter",
+    "initialAwareness": 0
+  }
+]
