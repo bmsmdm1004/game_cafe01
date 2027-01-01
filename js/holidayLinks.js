@@ -1,0 +1,5 @@
+import {policies,categories} from './salesView.js';
+import {productAvailability} from './development.js';
+export const workPolicies={day:'昼勤務',night:'夜勤務',random:'ランダム',CH01:'🎞️ 優先',CH02:'🍬 優先',CH03:'⭐️ 優先',CH04:'🚬 優先'};
+export function holidayPolicyChange(s,day,data,next,patch){if(day.isBusinessDay||s.progress.phase!=='managementPrep'||s.progress.cleared)throw Error('経営準備のみ変更可能');const n=structuredClone(s);if(patch.work!==undefined){if(!Object.hasOwn(workPolicies,patch.work))throw Error('勤務方針不正');n.workPolicy=patch.work;}if(patch.policy!==undefined){if(!Object.hasOwn(policies,patch.policy))throw Error('経営方針不正');n.policy={common:patch.policy};if(patch.policy==='specified'){const available=productAvailability(data.products,s.development,s.reputation.unlocked,next);for(const c of Object.keys(categories))if(!available.some(p=>p.category===c&&p.id===patch.specified?.[c]))throw Error('指定商品不正');n.specified={...patch.specified};}}return n;}
+export function holidayLinksModel(s,report,work){return {reputation:s.reputation.reputation,report,requests:work?.requests??[],policy:s.policy.common,work:s.workPolicy};}

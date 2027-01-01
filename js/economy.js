@@ -1,0 +1,23 @@
+import {updateInvestmentNew} from './investmentOptions.js';
+import {dressInfo} from './dress.js';
+import {initialProgress} from './progress.js';
+import {createRandom} from './random.js';
+import {drawEnvironment} from './environment.js';
+import {drawVisitors} from './visitors.js';
+import {recommendMenu,manualMenu} from './menu.js';
+import {drawOrders} from './orders.js';
+import {calculateFinance} from './finance.js';
+import {createProductState,awarenessValues,applyProductSales} from './awareness.js';
+import {createReputation,evaluateDay,recordDay,closePeriod} from './reputation.js';
+import {initialEquipment,equipmentEffects,purchaseEquipment} from './equipment.js';
+import {initialDevelopment,initialSeasons,updateSeasons,effectiveUnlocks,productAvailability,developProduct} from './development.js';
+export function initialEconomy(data,calendar,seed){return {progress:initialProgress(calendar),random:createRandom(seed).snapshot(),funds:data.rules.structured.initialFunds,products:createProductState(data.products),reputation:createReputation(),equipment:initialEquipment(),development:initialDevelopment(),seasons:initialSeasons(data.products,calendar[0]),policy:{common:'demand'},specified:{},today:null,records:[],periods:[]};}
+export function economyController(data,calendar){const {products,equipment,events,rules}=data;
+ const dayOf=s=>calendar.find(d=>d.date===s.progress.date);
+ const rngOf=s=>createRandom(s.random.seed,s.random);
+ const available=(s,d)=>productAvailability(products,s.development,s.reputation.unlocked,d);
+ function select(s,d,rng,cache={}){return recommendMenu({products,events,day:d,environment:s.today.environment,unlocked:effectiveUnlocks(s.development,s.reputation.unlocked,d),awareness:awarenessValues(s.products),effects:s.today.effects,policies:s.policy,specified:s.specified,cache},rng);}
+ function choice(state,{manual,policy,specified,reset=false}={}){const s=structuredClone(state),d=dayOf(s);if(s.progress.phase!=='playerChoice'||s.today?.date!==d.date)throw Error('選択時期不正');const rng=rngOf(s);if(policy)s.policy=structuredClone(policy);if(specified)s.specified=structuredClone(specified);if(reset)s.today.manual={};if(manual)Object.assign(s.today.manual,manual);s.today.auto=select(s,d,rng,s.today.auto.cache);s.today.menu=manualMenu(s.today.auto,s.today.manual,available(s,d));s.random=rng.snapshot();return s;}
+ function invest(state,kind,id){const s=structuredClone(state),day=dayOf(s);if(s.progress.phase!=='managementPrep')throw Error('経営準備時のみ');const args={products,equipment,day,calendar,funds:s.funds,id};const r=kind==='equipment'?purchaseEquipment({...args,state:s.equipment}):kind==='development'?developProduct({...args,state:s.development,equipmentState:s.equipment}):null;if(!r)throw Error('投資種別不正');s[kind]=r.state;s.funds=r.funds;return updateInvestmentNew(data,s);}
+ function handle(state,day){const s=structuredClone(state),rng=rngOf(s);if(day.date!==s.progress.date)throw Error('日付不一致');switch(s.progress.phase){case 'prepare':{const season=updateSeasons(products,s.seasons,day);s.seasons=season.state;s.today={date:day.date,environment:drawEnvironment(day,rules,rng),effects:equipmentEffects(equipment,s.equipment,day.date),manual:{},seasonUnlocks:season.newlyUnlocked,dress:dressInfo(day,events,products)};s.today.auto=select(s,day,rng);s.today.menu=s.today.auto;break;}case 'business':{if(s.today?.date!==day.date||s.records.some(r=>r.date===day.date))throw Error('営業重複・準備不足');const {environment,effects,menu}=s.today;const visitors=drawVisitors(day,environment,s.reputation.reputation,rules,rng);const orders=drawOrders({products,day,environment,visitors,menu,awareness:awarenessValues(s.products),effects},rng);const finance=calculateFinance({products,day,visitors,orders,funds:s.funds,effects,rules},rng);const evaluation=evaluateDay(products,day,environment,menu);s.products=applyProductSales(products,s.products,finance,day);s.reputation=recordDay(s.reputation,day,visitors,finance,evaluation);s.funds=finance.closingFunds;s.records.push({date:day.date,environment,effects,menu,visitors,orders,finance,evaluation,dress:s.today.dress});break;}case 'holidayUpdate':case 'finalUpdate':{const r=closePeriod(s.reputation,day,calendar,products);s.reputation=r.state;s.periods.push(r.report);break;}case 'periodReport':return updateInvestmentNew(data,s,true);case 'managementPrep':if(s.investmentNew)s.investmentNew={previous:s.investmentNew.current,current:[],fresh:[]};break;case 'annualReport':case 'ending':case 'specialRescue':throw Error('未接続の最終処理');default:break;}s.random=rng.snapshot();return s;}
+ return {handle,choice,invest};}
