@@ -1,6 +1,0 @@
-import {recordContent} from './collection.js';
-import {applyConversation} from './trust.js';
-export function initialSpecial(){return {unlocked:{}};}
-export function registerUnlocks(state,changes,date){const next=structuredClone(state);for(const c of changes)if(c.specialUnlocked&&!next.unlocked[c.person])next.unlocked[c.person]=date;return next;}
-export function specialCandidates(master,special,collection,contact,date,rescue=false){return master.filter(x=>x.type==='special'&&special.unlocked[x.characterId]&&!collection.entries[x.id]&&(rescue||special.unlocked[x.characterId]<date&&contact.people.some(p=>p.person===x.characterId))).sort((a,b)=>special.unlocked[a.characterId].localeCompare(special.unlocked[b.characterId])||a.characterId.localeCompare(b.characterId)).slice(0,rescue?Infinity:1);}
-export function occurSpecial(master,special,collection,trust,contact,date,rescue=false){const events=[];for(const x of specialCandidates(master,special,collection,contact,date,rescue)){const key='special:'+x.id;collection=recordContent(master,collection,x.id,date,key);const result=applyConversation(trust,x.characterId,key);trust=result.state;events.push({id:x.id,person:x.characterId,date,rescue,changes:result.changes});}return {collection,trust,events};}

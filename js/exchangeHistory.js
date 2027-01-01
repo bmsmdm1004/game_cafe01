@@ -1,3 +1,0 @@
-import {markRead} from './collection.js';
-export function collectionView(master,state,person=null){const items=master.filter(x=>person===null||x.characterId===person).map(x=>{const e=state.entries[x.id];return e?{id:x.id,locked:false,title:x.title,body:x.body??null,firstDate:e.firstDate,count:e.count,read:e.read}:{id:x.id,locked:true,title:'🔒 ？？？'};});const unlocked=items.filter(x=>!x.locked);return {items,total:items.length,collected:unlocked.length,unread:unlocked.filter(x=>!x.read).length};}
-export function readConversation(master,state,id){if(!master.some(x=>x.id===id))throw Error('Unknown conversation');return markRead(state,id);}

@@ -1,4 +1,0 @@
-const tabs=[['cafe','営業'],['money','経営'],['schedule','勤務'],['exchange','交流'],['records','記録']];
-const $=id=>document.getElementById(id);
-for(const [icon,label] of tabs){const b=document.createElement('button');const img=document.createElement('img');img.src=`assets/icons/${icon}.svg`;img.alt='';img.className='ui-icon';b.append(img,document.createTextNode(label));b.setAttribute('aria-current',label==='営業'?'page':'false');b.onclick=()=>{for(const x of $('tabs').children)x.setAttribute('aria-current',x===b?'page':'false');$('heading').textContent=label;};$('tabs').append(b);}
-for(const id of ['menu','confirm'])$(id).onclick=()=>{$('dialog-title').textContent=id==='menu'?'共通メニュー':'確認';$('dialog').showModal();};$('close').onclick=()=>$('dialog').close();$('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';$('brand').src=`assets/butterfly-${dark?'night':'day'}.svg`;};

@@ -1,4 +1,0 @@
-import {buildCalendar} from './calendar.js';
-import {loadData} from './data.js';
-const status=document.querySelector('#status');
-try{const d=await loadData();for(const [key,label] of Object.entries({products:'商品',equipment:'設備',characters:'人物',conversations:'個別会話',events:'その他イベント'})){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=d[key].length+' 件';document.querySelector('#counts').append(dt,dd)}const calendar=buildCalendar(d.rules,d.events);const summary=document.querySelector('#calendar');summary.textContent=`${calendar[0].date} ～ ${calendar.at(-1).date}｜${calendar.length}日・営業${calendar.filter(x=>x.isBusinessDay).length}日・定休${calendar.filter(x=>!x.isBusinessDay).length}日`;status.textContent='固定データ・カレンダー読み込み成功（v'+d.rules.sourceVersion+'）';}catch(e){status.textContent='読み込み失敗：'+e.message;status.setAttribute('role','alert');}
